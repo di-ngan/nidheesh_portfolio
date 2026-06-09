@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# MD files
+
+portfolio/AGENTS.md
+portfolio/CLAUDE.md
