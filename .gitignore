@@ -40,7 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# MD files
-
-portfolio/AGENTS.md
-portfolio/CLAUDE.md
+# Claude / AI agent config
+AGENTS.md
+CLAUDE.md
